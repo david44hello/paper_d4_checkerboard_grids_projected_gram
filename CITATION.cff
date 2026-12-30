@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you cite this preprint, please use the metadata below."
+title: "High-Density Torquato–Stillinger (2008) 4D Gaussian Crystallization Holds on Rectangular Supporting Grids Through Density 21/4 and Under Sharp Projected Gram Bounds"
+type: article
+authors:
+  - family-names: "Goel"
+    given-names: "Dave"
+    orcid: "https://orcid.org/0009-0008-7568-1943"
+version: "v1"
+date-released: 2026-12-30
+doi: "10.5281/zenodo.25775951"
+repository-code: "https://github.com/david44hello/paper_d4_checkerboard_grids_projected_gram"
